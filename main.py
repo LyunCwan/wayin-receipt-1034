@@ -6,7 +6,7 @@ RECEIPT = '"A company with no human staff: what our agents shipped, what they br
 
 
 def main() -> None:
-    assert 1 <= len(RECEIPT) <= 400
+    assert 1 <= len(RECEIPT) <= 400, len(RECEIPT)  # gate: 1-400 chars
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(RECEIPT)
